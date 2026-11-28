@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Move session to workspace",
+    "description": "Move a conversation to another workspace from the sidebar session menu while keeping its full history. Only the session log and workspace membership move; workspace files stay in place."
+  }
+}

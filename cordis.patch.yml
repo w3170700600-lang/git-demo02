@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-workspace-move
+      name: dsh-workspace-move
+      config: {}
